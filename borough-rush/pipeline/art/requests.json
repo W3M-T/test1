@@ -494,62 +494,6 @@
    "prompt": "New York shopfront at night, one bay wide: tenement entrance door with buzzers and stoop. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
   },
   {
-   "id": "ads-01",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "painted wall ad for an invented soap, sun-bleached, brick showing through. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
-   "id": "ads-02",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "painted wall ad for an invented hat maker, ghost sign, nearly gone. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
-   "id": "ads-03",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "peeling billboard for an invented lawyer, scratched face. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
-   "id": "ads-04",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "glossy billboard for an invented perfume, cold and expensive. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
-   "id": "ads-05",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "animated-screen still for an invented soda, saturated. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
-   "id": "ads-06",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "animated-screen still for an invented phone, white on black. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
-   "id": "ads-07",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "animated-screen still for an invented musical, red curtain. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
-   "id": "ads-08",
-   "group": "ads",
-   "priority": 3,
-   "aspect_ratio": "16:9",
-   "prompt": "dead LED screen with broken panels and burn-in. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
-  },
-  {
    "id": "grime-01",
    "group": "grime",
    "priority": 3,
@@ -621,6 +565,70 @@
    "craft": "taxi",
    "from": "craft-taxi-base2",
    "prompt": "Erase both visible wheels and tyres. Close the wheel arches with dented yellow sheet metal panels that have a black ventilation grille in them, and put a flat glowing white lift pad under each corner, so the car clearly floats with nothing below it. Change the nose: a flat, square, upright yellow front with one wide black horizontal intake and four round headlights, no badge, no oval emblem. Remove the black cylinder at the back and put two fat exhaust thrusters there. Keep the yellow paint, dents, checker stripe, bull bar, roof light, studio and lighting. Realistic photograph."
+  },
+  {
+   "id": "ads-01",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "Very old advertisement hand-painted directly onto a red brick wall in the 1930s, now badly faded so the brick shows through everywhere: big white and ochre block letters reading \"HOLLIS SOAP\", soot stains and water streaks. Straight-on photograph filling the frame edge to edge, flat even light, no sky, no people, no street."
+  },
+  {
+   "id": "ads-02",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "Very old advertisement hand-painted directly onto a dark sooty brick wall, almost worn away: tall condensed letters reading \"MARROW HATS\" with the outline of a bowler hat, peeling paint, patched bricks. Straight-on photograph filling the frame edge to edge, flat even light, no sky, no people, no street."
+  },
+  {
+   "id": "ads-03",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "Cheap printed accident-lawyer advertisement: a tired middle-aged man in a bad suit pointing at the viewer, yellow and black, big words \"HURT? CALL VIC\". The paper is sun-bleached, rain-stained, torn in long strips, with scratches across the face. The artwork itself fills the whole frame edge to edge, flat, no billboard frame, no wall, no background around it."
+  },
+  {
+   "id": "ads-04",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "Cold, expensive luxury perfume advertisement in black and white: the silhouette of a woman in profile behind wet glass, one thin gold line, small elegant gold word \"VESTAL\". The artwork itself fills the whole frame edge to edge, flat, no billboard frame, no wall, no background around it."
+  },
+  {
+   "id": "ads-05",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "Bright digital advertisement for a lime soda: explosion of green liquid and ice against black, huge slanted white word \"ZIP\". Visible LED pixel grid. The artwork itself fills the whole frame edge to edge, flat, no billboard frame, no wall, no background around it."
+  },
+  {
+   "id": "ads-06",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "Aggressive payday-loan advertisement on a digital screen: red and white, huge words \"CASH BY MIDNIGHT\", a hand holding a fan of banknotes with no readable print. Visible LED pixel grid, a few dead pixels. The artwork itself fills the whole frame edge to edge, flat, no billboard frame, no wall, no background around it."
+  },
+  {
+   "id": "ads-07",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "Theatre poster for a tragic musical: a lone figure at the rail of a night ferry, black water, heavy red curtain framing the scene, title \"THE LAST FERRY\" in worn white serif letters. The artwork itself fills the whole frame edge to edge, flat, no billboard frame, no wall, no background around it."
+  },
+  {
+   "id": "ads-08",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "seed": 5,
+   "prompt": "A broken giant LED advertising screen at night, seen straight on: almost entirely black, several square panels missing with wires behind, thin vertical coloured fault lines, one panel stuck on dim white, burnt-in ghost of an old picture. The artwork itself fills the whole frame edge to edge, flat, no billboard frame, no wall, no background around it."
   }
  ]
 }
