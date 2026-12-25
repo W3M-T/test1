@@ -19,6 +19,17 @@ Not toys, not spaceships. Each must be identifiable from its silhouette alone at
 | obsidian | Knife-thin catamaran twin hull with a bridge cockpit, teal glow. |
 | marlowe | Art Deco streamliner, long flutes, riveted fuselage, porthole vents, cream over green. |
 
+## Reference pictures
+
+`pipeline/art/out/craft-<id>-{front,side,rear}.jpg` and `cockpit-01..04.jpg`. Model from these: proportions, surfaces,
+wear and hardware. The front view decides when views disagree. They are references, so fix these on the model:
+
+- No wheels, landing legs, badges, logos or lettering on anything, even where a picture shows them.
+- taxi: wheels become four ducted lift fans on steel arms; the nose becomes flat and square with four round lamps, so
+  that it resembles no real car.
+- comet: one engine bell, not two. heron: skids become lift pads. vesper and bulwark rear views: ignore the tyres.
+- Cockpits: aircraft yoke instead of a round wheel; the driver's gloved hands are optional.
+
 ## GLB node contract (public/assets/vehicles/<id>.glb)
 
 +Z is forward, +Y up, origin at the centre of the footprint at body mid-height; metres; dimensions from the roster.

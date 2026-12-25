@@ -14,6 +14,10 @@ trash, rust, tagged gates. The references are a night photo of a rough Manhattan
 cyberpunk poster. Real materials, real scale, heavy wear. Neon colours belong to the race (craft, track, items) and to Times Square, nowhere else.
 All names, craft, items and logos are original. No real brands, no characters or marks from other games.
 
+Target pictures: `pipeline/art/out/target-01..07.jpg` (avenue, tenement street, highway, Midtown, Times Square, skyline,
+rooftop). Put your screenshot beside the matching one and close the gap. target-01 has the right street, but the sky and
+darkness of the others.
+
 ## Frame
 
 - `core/contracts.ts`: types every subsystem shares. `world/layout.ts`: city data layout.
