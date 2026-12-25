@@ -1,0 +1,574 @@
+{
+ "note": "Images to generate with Higgsfield, in priority order. Cast portraits are added once the Game Bible names the cast.",
+ "requests": [
+  {
+   "id": "target-01",
+   "group": "target",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "Looking down a wide Manhattan avenue at 3 a.m. from one metre above the wet asphalt, black puddles mirroring street lights, trash bags at the kerb, towers fading into low cloud, empty road. Night after rain, dark and gritty, sodium street light with deep black shadows, steam, photograph on a full-frame camera, 35mm, natural grain, no lens flare, no text, no logos."
+  },
+  {
+   "id": "target-02",
+   "group": "target",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "A Lower East Side side street of brick tenements with black fire escapes, tagged roll-down gates, one lit window, overflowing trash, wet cobbled patches. Night after rain, dark and gritty, sodium street light with deep black shadows, steam, photograph on a full-frame camera, 35mm, natural grain, no lens flare, no text, no logos."
+  },
+  {
+   "id": "target-03",
+   "group": "target",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "Under a rusted elevated highway by the river, dripping steel columns, stripped car on blocks, single flickering lamp. Night after rain, dark and gritty, sodium street light with deep black shadows, steam, photograph on a full-frame camera, 35mm, natural grain, no lens flare, no text, no logos."
+  },
+  {
+   "id": "target-04",
+   "group": "target",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "Midtown glass office canyon, cold and clean, a few dim lit floors, wet street, one steam stack venting. Night after rain, dark and gritty, sodium street light with deep black shadows, steam, photograph on a full-frame camera, 35mm, natural grain, no lens flare, no text, no logos."
+  },
+  {
+   "id": "target-05",
+   "group": "target",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "Times Square after closing, half the screens dead, the rest washing colour over wet empty pavement, litter. Night after rain, dark and gritty, sodium street light with deep black shadows, steam, photograph on a full-frame camera, 35mm, natural grain, no lens flare, no text, no logos."
+  },
+  {
+   "id": "target-06",
+   "group": "target",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "Lower Manhattan skyline from the black river, sparse lit windows, tops of towers lost in cloud, rain haze. Night after rain, dark and gritty, sodium street light with deep black shadows, steam, photograph on a full-frame camera, 35mm, natural grain, no lens flare, no text, no logos."
+  },
+  {
+   "id": "target-07",
+   "group": "target",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "View from a gravel rooftop with a wooden water tower across a dark cityscape, rain, steam from vents. Night after rain, dark and gritty, sodium street light with deep black shadows, steam, photograph on a full-frame camera, 35mm, natural grain, no lens flare, no text, no logos."
+  },
+  {
+   "id": "craft-01",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: balanced wedge, twin side pods, low rear wing, racing red over black. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "vesper"
+  },
+  {
+   "id": "craft-02",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: balanced wedge, twin side pods, low rear wing, racing red over black. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "vesper"
+  },
+  {
+   "id": "craft-03",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: tiny central pod, forward-swept winglets, exposed spine, single ring thruster, off-white and orange. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "kestrel"
+  },
+  {
+   "id": "craft-04",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: tiny central pod, forward-swept winglets, exposed spine, single ring thruster, off-white and orange. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "kestrel"
+  },
+  {
+   "id": "craft-05",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: broad armoured slab with rivets, twin stacked rear turbines, bull-nose intake, olive and brass. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "ironclad"
+  },
+  {
+   "id": "craft-06",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: broad armoured slab with rivets, twin stacked rear turbines, bull-nose intake, olive and brass. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "ironclad"
+  },
+  {
+   "id": "craft-07",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: long-bonnet grand tourer, fastback canopy, metal beltline, four slim thrusters, navy and silver. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "meridian"
+  },
+  {
+   "id": "craft-08",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: long-bonnet grand tourer, fastback canopy, metal beltline, four slim thrusters, navy and silver. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "meridian"
+  },
+  {
+   "id": "craft-09",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: short and angular, mismatched panels, big exposed engine behind the seat, yellow and black. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "hornet"
+  },
+  {
+   "id": "craft-10",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: short and angular, mismatched panels, big exposed engine behind the seat, yellow and black. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "hornet"
+  },
+  {
+   "id": "craft-11",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: low manta shape, wide flat tail, split rear fins, black with violet edge light. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "sable"
+  },
+  {
+   "id": "craft-12",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: low manta shape, wide flat tail, split rear fins, black with violet edge light. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "sable"
+  },
+  {
+   "id": "craft-13",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: needle nose, one huge rear engine bell, tail fin, faded seafoam and red. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "comet"
+  },
+  {
+   "id": "craft-14",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: needle nose, one huge rear engine bell, tail fin, faded seafoam and red. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "comet"
+  },
+  {
+   "id": "craft-15",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: square shoulders, heavy side skirts, roll cage, plough front splitter, grey and red. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "bulwark"
+  },
+  {
+   "id": "craft-16",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: square shoulders, heavy side skirts, roll cage, plough front splitter, grey and red. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "bulwark"
+  },
+  {
+   "id": "craft-17",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: wide thin gull wings with drooped tips, glass bubble nose, pale blue. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "heron"
+  },
+  {
+   "id": "craft-18",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: wide thin gull wings with drooped tips, glass bubble nose, pale blue. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "heron"
+  },
+  {
+   "id": "craft-19",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: boxy cab body, roof light, checker stripe, four corner lift pods, worn yellow. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "taxi"
+  },
+  {
+   "id": "craft-20",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: boxy cab body, roof light, checker stripe, four corner lift pods, worn yellow. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "taxi"
+  },
+  {
+   "id": "craft-21",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: knife-thin catamaran twin hull with a bridge cockpit, black with teal glow. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "obsidian"
+  },
+  {
+   "id": "craft-22",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: knife-thin catamaran twin hull with a bridge cockpit, black with teal glow. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "obsidian"
+  },
+  {
+   "id": "craft-23",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, front three-quarter view: Art Deco streamliner, long flutes, riveted fuselage, porthole vents, cream over dark green. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "marlowe"
+  },
+  {
+   "id": "craft-24",
+   "group": "craft",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Single-seat hovering anti-gravity racing machine, no wheels, exact side profile: Art Deco streamliner, long flutes, riveted fuselage, porthole vents, cream over dark green. Designed like a modern hypercar crossed with an aircraft, believable engineering, sculpted bodywork over carbon and heat-stained metal, chipped paint, road grime, used hard. Studio photograph, dark grey seamless background, soft overhead strip light, sharp detail, no text, no logos, no people.",
+   "craft": "marlowe"
+  },
+  {
+   "id": "cockpit-01",
+   "group": "cockpit",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Driver's eye view inside a hovering racing machine: stripped racing cockpit, carbon, taped switches, aircraft yoke, three small instrument screens switched off, rain on the canopy, dark wet city street ahead out of focus. Photograph, worn materials, no text, no logos, no hands."
+  },
+  {
+   "id": "cockpit-02",
+   "group": "cockpit",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Driver's eye view inside a hovering racing machine: old luxury cockpit, cracked leather, brass, aircraft yoke, three small instrument screens switched off, rain on the canopy, dark wet city street ahead out of focus. Photograph, worn materials, no text, no logos, no hands."
+  },
+  {
+   "id": "cockpit-03",
+   "group": "cockpit",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Driver's eye view inside a hovering racing machine: armoured heavy cockpit, roll cage, thick glass, aircraft yoke, three small instrument screens switched off, rain on the canopy, dark wet city street ahead out of focus. Photograph, worn materials, no text, no logos, no hands."
+  },
+  {
+   "id": "cockpit-04",
+   "group": "cockpit",
+   "priority": 1,
+   "aspect_ratio": "16:9",
+   "use_case": "product",
+   "resolution": "2k",
+   "prompt": "Driver's eye view inside a hovering racing machine: glass bubble cockpit, thin frame, aircraft yoke, three small instrument screens switched off, rain on the canopy, dark wet city street ahead out of focus. Photograph, worn materials, no text, no logos, no hands."
+  },
+  {
+   "id": "graffiti-01",
+   "group": "graffiti",
+   "priority": 2,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Street graffiti sheet on a fully transparent background: dense overlapping spray tags in black, silver and dull red. Invented abstract marks only, no words, no real crews, no symbols of hate. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge.",
+   "background": "transparent"
+  },
+  {
+   "id": "graffiti-02",
+   "group": "graffiti",
+   "priority": 2,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Street graffiti sheet on a fully transparent background: large faded throw-up lettering, abstract and unreadable. Invented abstract marks only, no words, no real crews, no symbols of hate. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge.",
+   "background": "transparent"
+  },
+  {
+   "id": "graffiti-03",
+   "group": "graffiti",
+   "priority": 2,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Street graffiti sheet on a fully transparent background: small marker tags and paint drips. Invented abstract marks only, no words, no real crews, no symbols of hate. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge.",
+   "background": "transparent"
+  },
+  {
+   "id": "graffiti-04",
+   "group": "graffiti",
+   "priority": 2,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Street graffiti sheet on a fully transparent background: torn, layered wheat-paste paper posters, unreadable print. Invented abstract marks only, no words, no real crews, no symbols of hate. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge.",
+   "background": "transparent"
+  },
+  {
+   "id": "graffiti-05",
+   "group": "graffiti",
+   "priority": 2,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Street graffiti sheet on a fully transparent background: stencils and stickers, worn. Invented abstract marks only, no words, no real crews, no symbols of hate. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge.",
+   "background": "transparent"
+  },
+  {
+   "id": "shopfront-01",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: closed steel roll-down shop gate covered in tags, rust at the bottom. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "shopfront-02",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: plywood boarded shopfront with torn posters, dead sign box above. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "shopfront-03",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: 24-hour corner deli front, dirty window, dim fluorescent interior, fruit crates. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "shopfront-04",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: pawn shop front with barred window. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "shopfront-05",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: laundromat front, half the lights dead. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "shopfront-06",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: liquor store front with security glass, one buzzing neon tube. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "shopfront-07",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: closed diner front, chairs on tables. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "shopfront-08",
+   "group": "shopfront",
+   "priority": 2,
+   "aspect_ratio": "16:9",
+   "use_case": "places",
+   "resolution": "2k",
+   "prompt": "New York shopfront at night, one bay wide: tenement entrance door with buzzers and stoop. Invented business, no readable words or brands. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-01",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "painted wall ad for an invented soap, sun-bleached, brick showing through. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-02",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "painted wall ad for an invented hat maker, ghost sign, nearly gone. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-03",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "peeling billboard for an invented lawyer, scratched face. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-04",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "glossy billboard for an invented perfume, cold and expensive. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-05",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "animated-screen still for an invented soda, saturated. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-06",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "animated-screen still for an invented phone, white on black. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-07",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "animated-screen still for an invented musical, red curtain. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "ads-08",
+   "group": "ads",
+   "priority": 3,
+   "aspect_ratio": "16:9",
+   "use_case": "ads_social",
+   "resolution": "2k",
+   "prompt": "dead LED screen with broken panels and burn-in. Invented brand only, minimal or no text. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "grime-01",
+   "group": "grime",
+   "priority": 3,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Seamless tileable texture photograph: water streaks and rust bleed down a pale wall. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "grime-02",
+   "group": "grime",
+   "priority": 3,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Seamless tileable texture photograph: soot and grime build-up at ledges. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "grime-03",
+   "group": "grime",
+   "priority": 3,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Seamless tileable texture photograph: peeling paint and efflorescence on brick. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  },
+  {
+   "id": "grime-04",
+   "group": "grime",
+   "priority": 3,
+   "aspect_ratio": "1:1",
+   "use_case": "other",
+   "resolution": "2k",
+   "prompt": "Seamless tileable texture photograph: oil stains and grit on wet asphalt from directly above. Straight-on orthographic view, evenly lit, no perspective, no cast shadow, fills the frame edge to edge."
+  }
+ ]
+}
