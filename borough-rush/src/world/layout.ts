@@ -33,7 +33,9 @@ export const STYLE_COUNT = 16;
  *   aInfo     u8x4 (not normalised)  style, seed, kind, ground-floor type
  */
 export const enum WallKind { Wall = 0, Roof = 1, Parapet = 2 }
-export const enum GroundFloor { None = 0, Retail = 1, Lobby = 2, Residential = 3, Garage = 4, NeonRetail = 5 }
+export const enum GroundFloor { None = 0, Retail = 1, Lobby = 2, Residential = 3, Garage = 4, NeonRetail = 5,
+  /** Closed down: tagged roll-gate or plywood over the glass, dead sign, no light. */
+  Shuttered = 6 }
 
 /**
  * Ground mesh attributes: position f32x3, normal snorm8x4,
@@ -49,8 +51,10 @@ export const enum Prop {
   TrashCan = 7, Bench = 8, Mailbox = 9, BusShelter = 10, ParkedTaxi = 11, ParkedSedan = 12, ParkedSuv = 13, ParkedVan = 14,
   WaterTower = 15, Hvac = 16, ScaffoldShed = 17, SteamStack = 18, FoodCart = 19, Billboard = 20, FireEscape = 21,
   Awning = 22, RoofAntenna = 23, StreetSign = 24, Cone = 25,
+  /** Curbside black bags and boxes, 1-4 m long. */
+  TrashPile = 26, Dumpster = 27, Barricade = 28, StrippedCar = 29,
 }
-export const PROP_COUNT = 26;
+export const PROP_COUNT = 30;
 export interface PropInstance { type: Prop; variant: number; flags: number; x: number; y: number; z: number; yaw: number; scale: number }
 
 export interface CityManifest {

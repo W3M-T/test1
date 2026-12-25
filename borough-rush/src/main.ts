@@ -15,7 +15,7 @@ const params: SceneParams = {
 async function boot(): Promise<void> {
   const app = new App(document.getElementById('view') as HTMLCanvasElement, { forceWebGL: query.has('webgl') });
   window.__game = app;
-  await app.init((query.get('tod') as TimeOfDay) ?? 'dusk', (query.get('q') as Quality) ?? 'high');
+  await app.init((query.get('tod') as TimeOfDay) ?? 'night', (query.get('q') as Quality) ?? 'high');
   const name = query.get('scene') ?? 'pipeline';
   const load = SCENES[name];
   if (!load) throw new Error(`Unknown scene "${name}"`);

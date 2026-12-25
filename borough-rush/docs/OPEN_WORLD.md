@@ -17,11 +17,11 @@ Manhattan: you start in the street, and every activity starts and ends there wit
 |---|---|
 | Street race | Pull up beside a rival craft, flash lights, race to a point you can both see. Any route. |
 | Circuit race | The kart-style race with items, on streets and skyway. Starts at its real start line. |
-| Fare | Off-duty taxi job: pick up, deliver across town against a clock, smooth driving tips more. |
+| Fare | Off-meter cab job: people who cannot call a real cab. Get them there, ask nothing, or do ask. |
 | Pursuit | Run from or chase a marked craft through traffic. |
 | Stunt | Rooftop jumps, glide distance, gaps between towers, near misses, drift zones. |
 | Speed trap | Cameras on avenues with a best speed per player. |
-| Delivery | Fragile cargo: hits cost money. |
+| Delivery | Sealed cargo for people who do not forgive scratches. |
 | Tag / King of the block | Couch party games for 2-4 players in a few blocks. |
 
 ## Discovery
@@ -32,9 +32,9 @@ Manhattan: you start in the street, and every activity starts and ends there wit
 
 ## The city reacts
 
-- Ground traffic with yellow cabs that brake, swerve and honk; signals they obey. Pedestrians stay on sidewalks and
-  jump clear: they are never hit.
-- Rival craft roam and can be challenged. Time of day moves; rain comes and goes.
+- Ground traffic with yellow cabs that brake, swerve and honk; signals they obey. Few pedestrians at this hour; they
+  jump clear and cannot be run over.
+- Rival craft and patrol craft roam. Rivals can be challenged; patrols can be bought, dodged or outrun. Time of day moves; rain comes and goes.
 
 ## Progression
 

@@ -9,9 +9,9 @@ The city is the game and races happen inside it: see `OPEN_WORLD.md` before you 
 
 ## Look
 
-Default is **blue hour after rain**: wet asphalt, lit windows, sodium and LED street light, neon, steam. The references are
-a photo of Manhattan at dusk and Gran Turismo's restraint, not a cyberpunk poster. Real materials, real scale, believable
-wear. Neon colours belong to the race (craft, track, items) and to Times Square, nowhere else.
+Default is **night after rain, dark and gritty** (see VISION.md): wet black asphalt, sodium light, few lit windows, steam,
+trash, rust, tagged gates. The references are a night photo of a rough Manhattan block and Gran Turismo's realism, not a
+cyberpunk poster. Real materials, real scale, heavy wear. Neon colours belong to the race (craft, track, items) and to Times Square, nowhere else.
 All names, craft, items and logos are original. No real brands, no characters or marks from other games.
 
 ## Frame
